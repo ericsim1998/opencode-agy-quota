@@ -1,0 +1,19 @@
+{
+  "name": "opencode-agy-quota",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Antigravity account quota pill and popover for OpenCode Desktop.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./rpc": "./src/rpc.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "^2.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
