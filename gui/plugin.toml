@@ -1,0 +1,8 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "agy-quota"
+name = "Antigravity Quota"
+version = "0.1.0"
+description = "Remaining Antigravity account allowance in the composer pill and popover."
+contract = "1.22"
+entry = "init.ts"
+capabilities = ["server-rpc"]
